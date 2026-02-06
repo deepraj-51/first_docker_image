@@ -73,9 +73,8 @@ docker ps -a
 ```
 
 ## Project URL
-```bash
-Project URL: https://github.com/deepraj-51/first_docker_image
 
-```
+https://github.com/deepraj-51/first_docker_image
+
 
 
